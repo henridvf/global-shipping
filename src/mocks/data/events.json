@@ -1,0 +1,423 @@
+{
+    "events": [
+        {
+            "eventID": "2d5ebbbf-faca-4c8d-8cf8-b172b62c1566D1",
+            "eventType": "TRANSPORT",
+            "eventDateTime": "2025-10-04T19:00:00+03:00",
+            "eventCreatedDateTime": "2025-10-06T00:00:00Z",
+            "eventClassifierCode": "EST",
+            "transportEventTypeCode": "DEPA",
+            "documentReferences": [
+                {
+                    "documentReferenceType": "BKG",
+                    "documentReferenceValue": "259987234"
+                },
+                {
+                    "documentReferenceType": "TRD",
+                    "documentReferenceValue": "259987234"
+                }
+            ],
+            "transportCall": {
+                "transportCallSequenceNumber": 1,
+                "location": {
+                    "locationName": "Kotka",
+                    "latitude": "60.47",
+                    "longitude": "26.92"
+                },
+                "otherFacility": "",
+                "modeOfTransport": "TRUCK",
+                "UNLocationCode": "FIKTK"
+            }
+        },
+        {
+            "eventID": "2d5ebbbf-faca-4c8d-8cf8-b172b62c1566A1",
+            "eventType": "TRANSPORT",
+            "eventDateTime": "2025-10-04T22:00:00+03:00",
+            "eventCreatedDateTime": "2025-10-06T00:00:00Z",
+            "eventClassifierCode": "EST",
+            "transportEventTypeCode": "ARRI",
+            "documentReferences": [
+                {
+                    "documentReferenceType": "BKG",
+                    "documentReferenceValue": "259987234"
+                },
+                {
+                    "documentReferenceType": "TRD",
+                    "documentReferenceValue": "259987234"
+                }
+            ],
+            "transportCall": {
+                "facilityCode": "FIKCT",
+                "transportCallSequenceNumber": 1,
+                "location": {
+                    "locationName": "KOTKA STEVECO TERMINAL",
+                    "latitude": "60.436489",
+                    "longitude": "26.885785"
+                },
+                "facilityCodeListProvider": "SMDG",
+                "facilityTypeCode": "POTE",
+                "otherFacility": "KOTKA STEVECO TERMINAL Kotka Finland 424 Merituulentie Kotka Finland 48310",
+                "modeOfTransport": "TRUCK",
+                "UNLocationCode": "FIKTK"
+            }
+        },
+        {
+            "eventID": "2d5ebbbf-faca-4c8d-8cf8-b172b62c1566D2",
+            "eventType": "TRANSPORT",
+            "eventDateTime": "2025-10-08T14:00:00+03:00",
+            "eventCreatedDateTime": "2025-10-06T00:00:00Z",
+            "eventClassifierCode": "EST",
+            "transportEventTypeCode": "DEPA",
+            "documentReferences": [
+                {
+                    "documentReferenceType": "BKG",
+                    "documentReferenceValue": "259987234"
+                },
+                {
+                    "documentReferenceType": "TRD",
+                    "documentReferenceValue": "259987234"
+                }
+            ],
+            "transportCall": {
+                "exportVoyageNumber": "541W",
+                "carrierVoyageNumber": "541W",
+                "facilityCode": "FIKCT",
+                "transportCallSequenceNumber": 2,
+                "location": {
+                    "locationName": "KOTKA STEVECO TERMINAL",
+                    "latitude": "60.436489",
+                    "longitude": "26.885785"
+                },
+                "facilityCodeListProvider": "SMDG",
+                "facilityTypeCode": "POTE",
+                "otherFacility": "KOTKA STEVECO TERMINAL Kotka Finland 424 Merituulentie Kotka Finland 48310",
+                "modeOfTransport": "VESSEL",
+                "vessel": {
+                    "vesselIMONumber": "9356115",
+                    "vesselName": "MAERSK NUBA",
+                    "vesselFlag": "HK",
+                    "vesselCallSignNumber": "VRLA5"
+                },
+                "UNLocationCode": "FIKTK"
+            }
+        },
+        {
+            "eventID": "2d5ebbbf-faca-4c8d-8cf8-b172b62c1566A2",
+            "eventType": "TRANSPORT",
+            "eventDateTime": "2025-10-14T05:00:00+02:00",
+            "eventCreatedDateTime": "2025-10-06T00:00:00Z",
+            "eventClassifierCode": "EST",
+            "transportEventTypeCode": "ARRI",
+            "documentReferences": [
+                {
+                    "documentReferenceType": "BKG",
+                    "documentReferenceValue": "259987234"
+                },
+                {
+                    "documentReferenceType": "TRD",
+                    "documentReferenceValue": "259987234"
+                }
+            ],
+            "transportCall": {
+                "exportVoyageNumber": "541W",
+                "carrierVoyageNumber": "541W",
+                "facilityCode": "NTB",
+                "transportCallSequenceNumber": 2,
+                "location": {
+                    "locationName": "NTB North Sea Terminal Bremerhaven",
+                    "latitude": "53.546800",
+                    "longitude": "8.578100"
+                },
+                "facilityCodeListProvider": "SMDG",
+                "facilityTypeCode": "POTE",
+                "otherFacility": "NTB North Sea Terminal Bremerhaven NTB CT4 27568 Bremerhaven Senator-Bortscheller-Str 14 Bremerhaven Germany 27568",
+                "modeOfTransport": "VESSEL",
+                "vessel": {
+                    "vesselIMONumber": "9356115",
+                    "vesselName": "MAERSK NUBA",
+                    "vesselFlag": "HK",
+                    "vesselCallSignNumber": "VRLA5"
+                },
+                "UNLocationCode": "DEBRV"
+            }
+        },
+        {
+            "eventID": "2d5ebbbf-faca-4c8d-8cf8-b172b62c1566D3",
+            "eventType": "TRANSPORT",
+            "eventDateTime": "2025-10-21T13:30:00+02:00",
+            "eventCreatedDateTime": "2025-10-06T00:00:00Z",
+            "eventClassifierCode": "EST",
+            "transportEventTypeCode": "DEPA",
+            "documentReferences": [
+                {
+                    "documentReferenceType": "BKG",
+                    "documentReferenceValue": "259987234"
+                },
+                {
+                    "documentReferenceType": "TRD",
+                    "documentReferenceValue": "259987234"
+                }
+            ],
+            "transportCall": {
+                "exportVoyageNumber": "542E",
+                "carrierVoyageNumber": "542E",
+                "facilityCode": "NTB",
+                "transportCallSequenceNumber": 3,
+                "location": {
+                    "locationName": "NTB North Sea Terminal Bremerhaven",
+                    "latitude": "53.546800",
+                    "longitude": "8.578100"
+                },
+                "facilityCodeListProvider": "SMDG",
+                "facilityTypeCode": "POTE",
+                "otherFacility": "NTB North Sea Terminal Bremerhaven NTB CT4 27568 Bremerhaven Senator-Bortscheller-Str 14 Bremerhaven Germany 27568",
+                "modeOfTransport": "VESSEL",
+                "vessel": {
+                    "vesselIMONumber": "9543108",
+                    "vesselName": "DAMIETTA EXPRESS",
+                    "vesselFlag": "DE",
+                    "vesselCallSignNumber": "DFPD2"
+                },
+                "UNLocationCode": "DEBRV"
+            }
+        },
+        {
+            "eventID": "2d5ebbbf-faca-4c8d-8cf8-b172b62c1566A3",
+            "eventType": "TRANSPORT",
+            "eventDateTime": "2025-11-18T08:00:00+04:00",
+            "eventCreatedDateTime": "2025-10-06T00:00:00Z",
+            "eventClassifierCode": "EST",
+            "transportEventTypeCode": "ARRI",
+            "documentReferences": [
+                {
+                    "documentReferenceType": "BKG",
+                    "documentReferenceValue": "259987234"
+                },
+                {
+                    "documentReferenceType": "TRD",
+                    "documentReferenceValue": "259987234"
+                }
+            ],
+            "transportCall": {
+                "exportVoyageNumber": "542E",
+                "carrierVoyageNumber": "542E",
+                "facilityCode": "APMT",
+                "transportCallSequenceNumber": 3,
+                "location": {
+                    "locationName": "Salalah Terminal",
+                    "latitude": "17.014001",
+                    "longitude": "54.091001"
+                },
+                "facilityCodeListProvider": "SMDG",
+                "facilityTypeCode": "POTE",
+                "otherFacility": "Salalah Terminal Salalah Terminal Salalah Oman",
+                "modeOfTransport": "VESSEL",
+                "vessel": {
+                    "vesselIMONumber": "9543108",
+                    "vesselName": "DAMIETTA EXPRESS",
+                    "vesselFlag": "DE",
+                    "vesselCallSignNumber": "DFPD2"
+                },
+                "UNLocationCode": "OMSLL"
+            }
+        },
+        {
+            "eventID": "2d5ebbbf-faca-4c8d-8cf8-b172b62c1566D4",
+            "eventType": "TRANSPORT",
+            "eventDateTime": "2025-11-25T22:00:00+04:00",
+            "eventCreatedDateTime": "2025-10-06T00:00:00Z",
+            "eventClassifierCode": "EST",
+            "transportEventTypeCode": "DEPA",
+            "documentReferences": [
+                {
+                    "documentReferenceType": "BKG",
+                    "documentReferenceValue": "259987234"
+                },
+                {
+                    "documentReferenceType": "TRD",
+                    "documentReferenceValue": "259987234"
+                }
+            ],
+            "transportCall": {
+                "exportVoyageNumber": "547S",
+                "carrierVoyageNumber": "547S",
+                "facilityCode": "APMT",
+                "transportCallSequenceNumber": 4,
+                "location": {
+                    "locationName": "Salalah Terminal",
+                    "latitude": "17.014001",
+                    "longitude": "54.091001"
+                },
+                "facilityCodeListProvider": "SMDG",
+                "facilityTypeCode": "POTE",
+                "otherFacility": "Salalah Terminal Salalah Terminal Salalah Oman",
+                "modeOfTransport": "VESSEL",
+                "vessel": {
+                    "vesselIMONumber": "9525352",
+                    "vesselName": "MAERSK CAPE TOWN",
+                    "vesselFlag": "SG",
+                    "vesselCallSignNumber": "9V9558"
+                },
+                "UNLocationCode": "OMSLL"
+            }
+        },
+        {
+            "eventID": "2d5ebbbf-faca-4c8d-8cf8-b172b62c1566A4",
+            "eventType": "TRANSPORT",
+            "eventDateTime": "2025-12-01T00:30:00+03:00",
+            "eventCreatedDateTime": "2025-10-06T00:00:00Z",
+            "eventClassifierCode": "EST",
+            "transportEventTypeCode": "ARRI",
+            "documentReferences": [
+                {
+                    "documentReferenceType": "BKG",
+                    "documentReferenceValue": "259987234"
+                },
+                {
+                    "documentReferenceType": "TRD",
+                    "documentReferenceValue": "259987234"
+                }
+            ],
+            "transportCall": {
+                "exportVoyageNumber": "547S",
+                "carrierVoyageNumber": "547S",
+                "facilityCode": "MCT",
+                "transportCallSequenceNumber": 4,
+                "location": {
+                    "locationName": "Mombasa Terminal",
+                    "latitude": "-4.046800",
+                    "longitude": "39.656201"
+                },
+                "facilityCodeListProvider": "SMDG",
+                "facilityTypeCode": "POTE",
+                "otherFacility": "Mombasa Terminal Kipevu Kenya Ports Authority, KPA Street Mombasa Kenya 80104",
+                "modeOfTransport": "VESSEL",
+                "vessel": {
+                    "vesselIMONumber": "9525352",
+                    "vesselName": "MAERSK CAPE TOWN",
+                    "vesselFlag": "SG",
+                    "vesselCallSignNumber": "9V9558"
+                },
+                "UNLocationCode": "KEMBA"
+            }
+        },
+        {
+            "eventID": "2d5ebbbf-faca-4c8d-8cf8-b172b62c1566D5",
+            "eventType": "TRANSPORT",
+            "eventDateTime": "2025-12-03T00:30:00+03:00",
+            "eventCreatedDateTime": "2025-10-06T00:00:00Z",
+            "eventClassifierCode": "EST",
+            "transportEventTypeCode": "DEPA",
+            "documentReferences": [
+                {
+                    "documentReferenceType": "BKG",
+                    "documentReferenceValue": "259987234"
+                },
+                {
+                    "documentReferenceType": "TRD",
+                    "documentReferenceValue": "259987234"
+                }
+            ],
+            "transportCall": {
+                "facilityCode": "MCT",
+                "transportCallSequenceNumber": 5,
+                "location": {
+                    "locationName": "Mombasa Terminal",
+                    "latitude": "-4.046800",
+                    "longitude": "39.656201"
+                },
+                "facilityCodeListProvider": "SMDG",
+                "facilityTypeCode": "POTE",
+                "otherFacility": "Mombasa Terminal Kipevu Kenya Ports Authority, KPA Street Mombasa Kenya 80104",
+                "modeOfTransport": "RAIL",
+                "UNLocationCode": "KEMBA"
+            }
+        },
+        {
+            "eventID": "2d5ebbbf-faca-4c8d-8cf8-b172b62c1566A5",
+            "eventType": "TRANSPORT",
+            "eventDateTime": "2025-12-04T00:30:00+03:00",
+            "eventCreatedDateTime": "2025-10-06T00:00:00Z",
+            "eventClassifierCode": "EST",
+            "transportEventTypeCode": "ARRI",
+            "documentReferences": [
+                {
+                    "documentReferenceType": "BKG",
+                    "documentReferenceValue": "259987234"
+                },
+                {
+                    "documentReferenceType": "TRD",
+                    "documentReferenceValue": "259987234"
+                }
+            ],
+            "transportCall": {
+                "transportCallSequenceNumber": 5,
+                "location": {
+                    "locationName": "Nairobi Inland Depot",
+                    "latitude": "-1.365870",
+                    "longitude": "36.912539"
+                },
+                "facilityTypeCode": "INTE",
+                "otherFacility": "Nairobi Inland Depot Off Mombasa Road Nairobi Kenya 00100",
+                "modeOfTransport": "RAIL",
+                "UNLocationCode": "KENBO"
+            }
+        },
+        {
+            "eventID": "13758717076",
+            "eventType": "SHIPMENT",
+            "eventDateTime": "2025-10-06T10:16:15Z",
+            "eventCreatedDateTime": "2025-10-06T10:16:15Z",
+            "eventClassifierCode": "ACT",
+            "shipmentEventTypeCode": "RECE",
+            "documentTypeCode": "SHI",
+            "documentID": "259987234",
+            "references": [
+                {
+                    "referenceType": "EQ",
+                    "referenceValue": "FFAU7190944"
+                },
+                {
+                    "referenceType": "CR",
+                    "referenceValue": "SEF-011883"
+                },
+                {
+                    "referenceType": "CR",
+                    "referenceValue": "SEF-011883"
+                },
+                {
+                    "referenceType": "CR",
+                    "referenceValue": "259987234"
+                }
+            ]
+        },
+        {
+            "eventID": "13758717536",
+            "eventType": "SHIPMENT",
+            "eventDateTime": "2025-10-06T10:16:24Z",
+            "eventCreatedDateTime": "2025-10-06T10:16:24Z",
+            "eventClassifierCode": "ACT",
+            "shipmentEventTypeCode": "DRFT",
+            "documentTypeCode": "TRD",
+            "documentID": "259987234",
+            "references": [
+                {
+                    "referenceType": "EQ",
+                    "referenceValue": "FFAU7190944"
+                },
+                {
+                    "referenceType": "CR",
+                    "referenceValue": "SEF-011883"
+                },
+                {
+                    "referenceType": "CR",
+                    "referenceValue": "SEF-011883"
+                },
+                {
+                    "referenceType": "CR",
+                    "referenceValue": "259987234"
+                }
+            ]
+        }
+    ]
+}
